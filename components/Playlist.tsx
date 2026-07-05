@@ -20,24 +20,24 @@ interface Track {
 const tracks: Track[] = [
   {
     id: 1,
-    title: 'Dil Cheeze Tujhe Dedi',
-    description: 'You own this heart — dedicated to you 💞',
+    title: 'Nothing Bruno Major',
+    description: 'I love you dom — i dedicate this to you 💞',
     image: '/assets/music1.png',
-    audio: '/assets/music1-Bpgt1BZ5.mp3',
+    audio: '/assets/Nothing_-_bruno_major_(mp3.pm)',
   },
   {
     id: 2,
-    title: 'If the world was ending',
-    description: "Even if the world ends, I'd still find you 🤍",
+    title: 'The only Exception',
+    description: "You are my only exception 🤍",
     image: '/assets/music2.png',
-    audio: '/assets/music2-mdcMq3L1.mp3',
+    audio: '/assets/Paramore - The Only Exception  Lyrics',
   },
   {
     id: 3,
-    title: 'Dil ka Jo Haal hai',
-    description: 'Tu Kaare Dil Bekarar 💞',
+    title: 'Especially for you',
+    description: 'I will always show my love  💞',
     image: '/assets/music3.png',
-    audio: '/assets/music3-ClPh4k2q.mp3',
+    audio: '/assets/MYMP - Especially For You (Official Lyric Video)',
   },
 ];
 
@@ -313,7 +313,7 @@ export default function Playlist({ onContinue }: PlaylistProps) {
           ) : (
             <div className="mb-6 h-20 flex items-center justify-center">
               <div className="text-base text-[#9a4c73] font-medium text-center">
-                Choose a track to start vibing ✨
+                Choose a track to listen to ✨
               </div>
             </div>
           )}

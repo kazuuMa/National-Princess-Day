@@ -1,13 +1,13 @@
 export const messageData = {
-  title: 'Happy National Princess Day 👑',
-  subtitle: 'To my favorite princess — today, and every day.',
-  body: `Hey princess,
+  title: 'Hi baby, good morning',
+  subtitle: 'To my girl — today, yesterday, and every day.',
+  body: `Hey baby,
 
-I found something pretty today and it made me think of you — soft, bright, and impossible not to smile at. I wanted to celebrate you — your kindness, your laugh, the way you brighten my days.
+I wanna make it up to you for the past few days. First off, i am so sorry na i made you doubt how much you mean to me. baby, i hope u really do know na i love you so much, i hope you know just how much you mean to me and nothing will ever change that
 
-You're my queen of small things and big heart. Happy National Princess Day. 🌸
+You are the best thing to have ever happened to me, nothing will ever change that. I am so happy to be able to call you mine
 
-— With all my love, Rushi`,
+— With all my love, Marc`,
   cta: 'Open your gift ✨',
   toast: {
     copied: 'Message copied! Send it with a heart 💌',

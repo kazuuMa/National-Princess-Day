@@ -150,27 +150,27 @@ export default function FinalLetter({ onRestart }: FinalLetterProps) {
 
             <article className="handwriting text-sm sm:text-base text-[#1b0d14] leading-relaxed space-y-4">
               <p className="text-[#f04299] font-semibold">
-                My sweetest Cutiepie,
+                Dom,
               </p>
               <p>
                 You&apos;re the calm I reach for and the laugh that brightens my
                 day.
               </p>
               <p className="text-[#5a9bb8]">
-                I hope this tiny world made you smile — and whispered how much
+                I hope this little message made you smile — and tells you how much
                 you mean to me.
               </p>
               <p>
                 I&apos;ll keep making memories, big and small, always with you.
               </p>
               <p className="text-[#a67fb8]">
-                Forever yours, in every little universe.
+                Forever yours, marc, in every little universe.
               </p>
             </article>
 
             <div className="mt-6 flex flex-col sm:flex-row justify-between gap-3 items-center">
               <div className="text-xs text-[#9a4c73]">
-                Sealing will finish the experience.
+                Will you be my girlfriend?
               </div>
               <div className="flex gap-3 relative">
                 <AnimatePresence>

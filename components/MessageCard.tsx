@@ -285,7 +285,7 @@ export default function MessageCard({
                           {/* Letter body */}
                           <div className="handwriting text-sm sm:text-base leading-relaxed text-[#1b0d14] pb-20 pt-6">
                             <div className="mb-4 text-[#f04299] font-medium">
-                              My dearest Divya,
+                              My dearest Dom,
                             </div>
                             <div
                               className="mb-6 text-justify"
@@ -295,13 +295,13 @@ export default function MessageCard({
                               that I never want to wake up from. I want you to
                               know that you are the most precious person in my
                               life. Every day with you is a gift, and I&apos;m
-                              grateful for every second we share together. You
-                              make me want to be the best version of myself.
+                              grateful for every second we share together, and
+                              I want to make it like that, with you, forever.
                             </div>
                             <div className="mt-8 ml-auto w-fit">
                               <div className="font-medium text-[#f04299]">
                                 <TypewriterText
-                                  text="With all my love, Always yours 💕"
+                                  text="With all my love, Marc 💕"
                                   duration={2}
                                   delay={0}
                                   onComplete={() =>

@@ -39,17 +39,17 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>Happy National Princess Day 👑</title>
+        <title>Hi baby, good morning</title>
         <meta
           name="description"
-          content="A special surprise for National Princess Day - A delightful interactive experience with love letters, music, and memories"
+          content="A special letter for my baby"
         />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta
           name="keywords"
           content="National Princess Day, love letter, surprise, romantic, interactive"
         />
-        <meta name="author" content="Made with 💕" />
+        <meta name="marc" content="Made with 💕" />
 
         {/* Favicon - Multiple formats for better browser support */}
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -58,10 +58,10 @@ export default function Home() {
 
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="Happy National Princess Day 👑" />
+        <meta property="og:title" content="Hi baby, good morning" />
         <meta
           property="og:description"
-          content="A special surprise for National Princess Day - A delightful interactive experience with love letters, music, and memories"
+          content="A special letter for my baby"
         />
         <meta property="og:image" content="/og-image.jpg" />
         <meta
@@ -71,10 +71,10 @@ export default function Home() {
 
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Happy National Princess Day 👑" />
+        <meta name="twitter:title" content="Hi baby, good morning" />
         <meta
           name="twitter:description"
-          content="A special surprise for National Princess Day"
+          content="A special letter for my baby"
         />
         <meta name="twitter:image" content="/og-image.jpg" />
 
